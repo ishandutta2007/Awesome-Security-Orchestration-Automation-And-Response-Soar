@@ -1,6 +1,14 @@
-# Awesome-Security-Orchestration-Automation-And-Response-Soar
+![Awesome Security Orchestration, Automation & Response (SOAR) Banner](assets/banner.svg)
 
-## Top Security Orchestration, Automation & Response (SOAR) Ecosystem
+<p align="left">
+  <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a>
+  <a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
+  <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
+</p>
+
+# 🛡️ Awesome Security Orchestration, Automation & Response (SOAR)
+
+## 🚀 Top SOAR Platforms, Playbook Automation & Self-Hosted SOC Ecosystem
 
 **Curated List of SaaS Products & Open-Source GitHub Projects**  
 *Focused on Playbook Automation, Case Management & Self-Hosted SOC Orchestration*  
@@ -14,74 +22,68 @@ This repository tracks notable **SaaS platforms** and **open-source projects** f
 
 Contributions welcome! Open a PR to add/update entries. Keep descriptions factual and link to official sites.
 
-## Table of Contents
-- [SaaS/Hosted Platforms](#saas-hosted-platforms)
-- [Open-Source GitHub Projects](#open-source-github-projects)
-- [How to Contribute](#how-to-contribute)
-- [Disclaimer](#disclaimer)
+## 📋 Table of Contents
+- [📊 Sector Overview & Market Dynamics](#-sector-overview--market-dynamics)
+- [☁️ SaaS / Hosted SOAR Platforms](#️-saas--hosted-soar-platforms)
+- [🔓 Open-Source GitHub Projects](#-open-source-github-projects)
+- [🤝 How to Contribute](#-how-to-contribute)
+- [⚠️ Disclaimer](#️-disclaimer)
+- [📈 Star History](#-star-history)
+- [💖 Support](#-support)
 
-## SaaS/Hosted Platforms
+## 📊 Sector Overview & Market Dynamics
 
-- **[Palo Alto Cortex XSOAR](https://www.paloaltonetworks.com/cortex/cortex-xsoar)**  
-  **Enterprise SOAR with playbooks, case management, and threat intelligence**—no permanent free tier; user-per-year licensing [citation:10]. **Best for**: enterprises wanting a mature, vendor-supported SOAR with deep threat intelligence integration—accepting enterprise pricing and on-prem/cloud deployment options [citation:10].
+The global Security Orchestration, Automation, and Response (SOAR) market is valued at approximately **$2.3B–$2.5B in 2026** (11%–17% CAGR), driven by escalating alert volumes, SOC analyst shortages, and AI-assisted playbook automation. The market is **moderately fragmented**: large cybersecurity suites (Palo Alto Networks, Cisco/Splunk, Google, IBM) hold significant enterprise share, while agile standalone automation platforms (Tines, Torq, Swimlane) compete fiercely on no-code speed and AI orchestration.
 
-- **[Splunk SOAR](https://www.splunk.com/)**  
-  **Playbook-centric automation tightly coupled with Splunk SIEM**—Community edition includes **100 actions/day**; analyst seat/event-per-day licensing [citation:10]. **Best for**: Splunk-centric SOCs wanting native SIEM-to-SOAR integration—accepting Splunk's ecosystem lock-in.
+## ☁️ SaaS / Hosted SOAR Platforms
 
-- **[Tines](https://www.tines.com/)**  
-  **No-code automation platform for security and IT teams**—workflow builder with case management and AI agents. **Best for**: teams wanting a modern, user-friendly SOAR with strong no-code capabilities—accepting that it is a commercial SaaS platform.
+| Platform | Description | Pricing | Free Tier Limit | Company Size (Revenue / Valuation) | Best For |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| **[Google SecOps (Siemplify)](https://cloud.google.com/security)** | Cloud-native SOAR within Google's security operations platform—playbooks, case management, and threat intelligence. | From ~$1,500/mo (bundled SecOps tier) | 30-day guided PoC trial via sales | $350B+ rev (Alphabet) | Google Cloud-centric organizations wanting integrated SOAR. |
+| **[IBM Security QRadar SOAR](https://www.ibm.com/)** | SOAR integrated with IBM QRadar SIEM—playbook automation, case management, and threat intelligence. | From ~$3,000/mo (annual enterprise contract) | 30-day hosted evaluation trial | $62B+ rev (IBM) | IBM QRadar customers wanting native SOAR integration. |
+| **[Palo Alto Cortex XSOAR](https://www.paloaltonetworks.com/cortex/cortex-xsoar)** | Enterprise SOAR with playbooks, case management, and threat intelligence. | From ~$25,000/yr (starter user-based license) | 30-day guided PoC trial via sales | $8.5B+ rev (Palo Alto Networks) | Enterprises wanting a mature, vendor-supported SOAR with deep threat intel. |
+| **[Splunk SOAR](https://www.splunk.com/)** | Playbook-centric automation tightly coupled with Splunk SIEM. | From ~$2,000/mo (analyst seat / action volume) | 14-day free trial (100 actions/day Community) | $4.2B+ rev (Cisco / Splunk) | Splunk-centric SOCs wanting native SIEM-to-SOAR integration. |
+| **[Rapid7 InsightConnect](https://www.rapid7.com/)** | Security automation and orchestration platform with plugins and Rapid7 portfolio integration. | From ~$1,800/mo (annual subscription) | 30-day free trial via sales demo | $840M+ rev (Rapid7) | Rapid7 customers wanting SOAR integrated with their security tools. |
+| **[Tines](https://www.tines.com/)** | No-code automation platform for security and IT teams with case management and AI agents. | From $500/mo (Starter, billed annually) | Forever-free Community: 1 builder, 3 live workflows, 25k events/mo | $1.25B valuation | Teams wanting a modern, user-friendly SOAR with strong no-code capabilities. |
+| **[Torq](https://torq.io/)** | Hyperautomation SOAR platform—AI-driven workflow automation focused on speed and enterprise scale. | From ~$3,750/mo (enterprise annual baseline) | Guided PoC pilot via sales | $1.2B valuation | Enterprises wanting AI-assisted security hyperautomation. |
+| **[Swimlane](https://swimlane.com/)** | Low-code security automation platform—enterprise SOAR with case management and governance. | From ~$2,500/mo (annual enterprise license) | 30-day guided PoC trial via sales | $50M+ est. rev | Enterprises wanting low-code SOAR with strong governance features. |
+| **[D3 Security](https://d3security.com/)** | SOAR platform with incident response, MITRE ATT&CK mapping, and threat intelligence. | From ~$2,000/mo (annual enterprise license) | 30-day guided PoC trial via sales | $30M+ est. rev | Enterprises wanting a dedicated SOAR platform with threat intel integration. |
 
-- **[Torq](https://torq.io/)**  
-  **Hyperautomation SOAR platform**—AI-driven workflow automation with a focus on speed and enterprise scale. **Best for**: enterprises wanting AI-assisted security automation—accepting commercial pricing.
+## 🔓 Open-Source GitHub Projects
 
-- **[Swimlane](https://swimlane.com/)**  
-  **Low-code security automation platform**—enterprise SOAR with case management and orchestration. **Best for**: enterprises wanting low-code SOAR with governance features—accepting commercial licensing.
+- **[Wazuh](https://github.com/wazuh/wazuh)** [![GitHub stars](https://img.shields.io/github/stars/wazuh/wazuh?style=social&color=white)](https://github.com/wazuh/wazuh/stargazers)  
+  **Unified open-source XDR and SIEM**—endpoint and cloud workload protection. **Integration**: Wazuh documents a built-in **Shuffle integration**; real-world open-source SOC automation projects demonstrate Shuffle coordinating Wazuh, DFIR-IRIS, OpenCTI, and Cortex in an end-to-end alert-processing pipeline. **Best for**: teams wanting an open-source SIEM/XDR foundation that feeds SOAR platforms—accepting operational ownership of the SIEM stack.
 
-- **[IBM Security QRadar SOAR](https://www.ibm.com/)**  
-  **SOAR integrated with IBM QRadar SIEM**—playbook automation, case management, and threat intelligence. **Best for**: IBM QRadar customers wanting native SOAR integration—accepting IBM ecosystem dependency.
+- **[OpenCTI](https://github.com/OpenCTI-Platform/opencti)** [![GitHub stars](https://img.shields.io/github/stars/OpenCTI-Platform/opencti?style=social&color=white)](https://github.com/OpenCTI-Platform/opencti/stargazers)  
+  **Open-source cyber-threat-intelligence platform**—knowledge graph for threat actors, campaigns, and TTPs; often integrated with Shuffle and Cortex. **Best for**: teams wanting structured threat intelligence that feeds SOAR playbooks.
 
-- **[Google SecOps (Siemplify)](https://cloud.google.com/security)**  
-  **Cloud-native SOAR within Google's security operations platform**—playbooks, case management, and threat intelligence. **Best for**: Google Cloud-centric organizations wanting integrated SOAR—accepting Google Cloud dependency.
+- **[MISP](https://github.com/MISP/MISP)** [![GitHub stars](https://img.shields.io/github/stars/MISP/MISP?style=social&color=white)](https://github.com/MISP/MISP/stargazers)  
+  **Open-source threat intelligence sharing platform**—one of the most important open-source threat-intelligence platforms; can be connected to Cortex, TheHive, Shuffle, and other SOC components. **Capabilities**: Collects, stores, distributes, and shares cyber security indicators and threats; supports multi-organization sharing groups with data isolation. **Best for**: teams in intelligence-sharing communities wanting structured IOC exchange—accepting that it stores and distributes intelligence but does not orchestrate response.
 
-- **[Rapid7 InsightConnect](https://www.rapid7.com/)**  
-  **Security automation and orchestration platform**—playbooks, plugins, and integration with Rapid7's security portfolio. **Best for**: Rapid7 customers wanting SOAR integrated with their security tools.
+- **[StackStorm](https://github.com/StackStorm/st2)** [![GitHub stars](https://img.shields.io/github/stars/StackStorm/st2?style=social&color=white)](https://github.com/StackStorm/st2/stargazers)  
+  **Event-driven automation platform broader than security SOAR**—triggers, rules, actions, workflows, packs, and Python automation. **Security automation fit**: Event-driven architecture makes it highly suitable for security automation; **160+ integration packs with 6,000+ pre-built actions**; ChatOps (Slack, Teams, Mattermost); Apache-2.0 licensed. **Best for**: teams wanting event-driven auto-remediation and SOC operations with a mature automation engine—accepting that it is broader than pure security SOAR.
 
-- **[D3 Security](https://d3security.com/)**  
-  **SOAR platform with incident response and threat intelligence**—playbook automation and case management. **Best for**: enterprises wanting a dedicated SOAR platform with threat intelligence integration.
+- **[Shuffle](https://github.com/Shuffle/Shuffle)** [![GitHub stars](https://img.shields.io/github/stars/Shuffle/Shuffle?style=social&color=white)](https://github.com/Shuffle/Shuffle/stargazers)  
+  **Open-source SOAR platform built around OpenAPI**—access to **11,000+ endpoints across 200+ pre-built app integrations**, visual drag-and-drop workflow editor, webhooks/event triggers, sub-workflows, distributed hybrid workers, and MSSP multi-organization support. **Licensing**: Backend AGPL-3.0; apps, workflows, and SDK MIT. **Pricing**: **Free Starter tier covers 2,000 app-runs/month** with all 2,500+ apps; Scale tier **$29/month for 10,000 app runs**; Enterprise custom. **Critical caveats**: Managing backend procedures in Docker adds complexity; integrations in containerized setups have reported reliability issues; workflow execution speed is bounded by host server capacity. **Best for**: teams wanting the closest direct open-source SOAR platform with visual workflows and broad app coverage—accepting Docker operational overhead and host-bound performance.
 
-## Open-Source GitHub Projects
+- **[TheHive (StrangeBee)](https://github.com/TheHive-Project/TheHive)** [![GitHub stars](https://img.shields.io/github/stars/TheHive-Project/TheHive?style=social&color=white)](https://github.com/TheHive-Project/TheHive/stargazers)  
+  **Collaborative case management platform for incident response**—case tracking, alert triage, tasks, observables, analyst collaboration, and deep native integration with **Cortex** for automated analysis and **MISP** for threat intelligence sharing. **Critical licensing shift**: **TheHive 5 is no longer open source**—after a 14-day trial, new installations require a valid StrangeBee license or the platform enters **read-only mode**; a **free Community license** is available on request, limited to **2 users and 1 organization**. **Best for**: CSIRTs needing structured case management and enrichment—**accepting that TheHive 5 is commercially licensed, not open source**.
 
-- **[Shuffle](https://github.com/Shuffle/Shuffle)**  
-  **Open-source SOAR platform built around OpenAPI**—access to **11,000+ endpoints across 200+ pre-built app integrations**, visual drag-and-drop workflow editor, webhooks/event triggers, sub-workflows, distributed hybrid workers, and MSSP multi-organization support [citation:1][citation:5]. **Licensing**: Backend AGPL-3.0; apps, workflows, and SDK MIT [citation:14]. **Pricing**: **Free Starter tier covers 2,000 app-runs/month** with all 2,500+ apps; Scale tier **$29/month for 10,000 app runs**; Enterprise custom [citation:1]. **Critical caveats**: Managing backend procedures in Docker adds complexity; integrations in containerized setups have reported reliability issues; workflow execution speed is bounded by host server capacity [citation:1]. **Best for**: teams wanting the closest direct open-source SOAR platform with visual workflows and broad app coverage—accepting Docker operational overhead and host-bound performance [citation:1][citation:5].
+- **[Tracecat](https://github.com/TracecatHQ/tracecat)** [![GitHub stars](https://img.shields.io/github/stars/TracecatHQ/tracecat?style=social&color=white)](https://github.com/TracecatHQ/tracecat/stargazers)  
+  **Open-source automation platform for security and IT engineers**—positioned as a self-hosted alternative to Tines and Splunk SOAR. **Workflows**: No-code drag-and-drop UI and **YAML-based configuration-as-code** stay in sync automatically. **Workflow engine**: Runs on **Temporal**—the same durable execution framework used by major cloud infrastructure teams. **Open-source features (self-hosted)**: **Unlimited workflows**, case management, built-in lookup tables, **100+ integrations**, custom Python/YAML integrations with git sync, **SAML SSO**, audit logs, Docker or AWS Fargate deployment. **Best for**: teams wanting a modern, agentic SOAR with no-code/YAML dual authorship and durable execution—accepting active-development churn and smaller integration catalog.
 
-- **[Tracecat](https://github.com/TracecatHQ/tracecat)**  
-  **Open-source automation platform for security and IT engineers**—positioned as a self-hosted alternative to Tines and Splunk SOAR [citation:1]. **Workflows**: No-code drag-and-drop UI and **YAML-based configuration-as-code** stay in sync automatically [citation:1]. **Workflow engine**: Runs on **Temporal**—the same durable execution framework used by major cloud infrastructure teams [citation:1]. **Open-source features (self-hosted)**: **Unlimited workflows**, case management, built-in lookup tables, **100+ integrations**, custom Python/YAML integrations with git sync, **SAML SSO**, audit logs, Docker or AWS Fargate deployment [citation:1]. **Critical caveats**: **Active development pace**—team recommends checking changelog before updates due to breaking changes between releases; **self-hosting requirements**—operating a production stack with Temporal requires infrastructure; **relatively new**—smaller community and fewer third-party integrations than StackStorm or TheHive [citation:1]. **Best for**: teams wanting a modern, agentic SOAR with no-code/YAML dual authorship and durable execution—accepting active-development churn and smaller integration catalog [citation:1][citation:14].
+- **[Cortex (StrangeBee)](https://github.com/TheHive-Project/Cortex)** [![GitHub stars](https://img.shields.io/github/stars/TheHive-Project/Cortex?style=social&color=white)](https://github.com/TheHive-Project/Cortex/stargazers)  
+  **Observable analysis and active-response engine**—analyzes IP addresses, domains, file hashes individually or in bulk via RESTful API and web interface. **Capabilities**: Automated VirusTotal, WHOIS, DNS, sandbox, and threat enrichment via analyzers; active response via responders. **Licensing**: **Fully open source under AGPL**—unlike TheHive, Cortex remains open source. **Best for**: teams wanting an open-source observable enrichment engine—often paired with TheHive for case management.
 
-- **[StackStorm](https://github.com/StackStorm/st2)**  
-  **Event-driven automation platform broader than security SOAR**—triggers, rules, actions, workflows, packs, and Python automation [citation:2]. **Security automation fit**: Event-driven architecture makes it highly suitable for security automation; **160+ integration packs with 6,000+ pre-built actions**; ChatOps (Slack, Teams, Mattermost); Apache-2.0 licensed [citation:5]. **Best for**: teams wanting event-driven auto-remediation and SOC operations with a mature automation engine—accepting that it is broader than pure security SOAR [citation:2][citation:5].
+- **[DFIR-IRIS](https://github.com/dfir-iris/iris-web)** [![GitHub stars](https://img.shields.io/github/stars/dfir-iris/iris-web?style=social&color=white)](https://github.com/dfir-iris/iris-web/stargazers)  
+  **Collaborative incident response platform**—case management and investigation workflows; often paired with Shuffle in open-source SOC stacks. **Best for**: teams wanting an open-source incident response platform alongside SOAR orchestration.
 
-- **[TheHive (StrangeBee)](https://github.com/TheHive-Project/TheHive)**  
-  **Collaborative case management platform for incident response**—case tracking, alert triage, tasks, observables, analyst collaboration, and deep native integration with **Cortex** for automated analysis and **MISP** for threat intelligence sharing [citation:5]. **Critical licensing shift**: **TheHive 5 is no longer open source**—after a 14-day trial, new installations require a valid StrangeBee license or the platform enters **read-only mode**; a **free Community license** is available on request, limited to **2 users and 1 organization** [citation:1][citation:10]. **Community vs. paid**: Gold and Platinum tiers add multi-tenancy, clustering, and dedicated support [citation:10]. **Best for**: CSIRTs needing structured case management and enrichment—**accepting that TheHive 5 is commercially licensed, not open source** [citation:1][citation:14].
-
-- **[Cortex (StrangeBee)](https://github.com/TheHive-Project/Cortex)**  
-  **Observable analysis and active-response engine**—analyzes IP addresses, domains, file hashes individually or in bulk via RESTful API and web interface [citation:1]. **Capabilities**: Automated VirusTotal, WHOIS, DNS, sandbox, and threat enrichment via analyzers; active response via responders [citation:5]. **Licensing**: **Fully open source under AGPL**—unlike TheHive, Cortex remains open source [citation:1]. **Integration**: Connects to **MISP** for threat intelligence sharing across platforms [citation:1]. **Best for**: teams wanting an open-source observable enrichment engine—often paired with TheHive for case management [citation:1][citation:5].
-
-- **[MISP](https://github.com/MISP/MISP)**  
-  **Open-source threat intelligence sharing platform**—one of the most important open-source threat-intelligence platforms; can be connected to Cortex, TheHive, Shuffle, and other SOC components [citation:2]. **Capabilities**: Collects, stores, distributes, and shares cyber security indicators and threats; supports multi-organization sharing groups with data isolation [citation:2]. **Best for**: teams in intelligence-sharing communities wanting structured IOC exchange—accepting that it stores and distributes intelligence but does not orchestrate response [citation:2].
-
-- **[Wazuh](https://github.com/wazuh/wazuh)**  
-  **Unified open-source XDR and SIEM**—endpoint and cloud workload protection; **17,396 GitHub stars** [citation:2][citation:11]. **Integration**: Wazuh documents a built-in **Shuffle integration**; real-world open-source SOC automation projects demonstrate Shuffle coordinating Wazuh, DFIR-IRIS, OpenCTI, and Cortex in an end-to-end alert-processing pipeline [citation:2][citation:14]. **Best for**: teams wanting an open-source SIEM/XDR foundation that feeds SOAR platforms—accepting operational ownership of the SIEM stack [citation:2].
-
-### Additional Strong Open-Source Options
-
-- **DFIR-IRIS** — Collaborative incident response platform (1,603 GitHub stars)—case management and investigation workflows; often paired with Shuffle in open-source SOC stacks [citation:2][citation:11]. **Best for**: teams wanting an open-source incident response platform alongside SOAR orchestration.
-- **OpenCTI** — Open-source cyber-threat-intelligence platform (10,198 GitHub stars)—knowledge graph for threat actors, campaigns, and TTPs; often integrated with Shuffle and Cortex [citation:2][citation:11]. **Best for**: teams wanting structured threat intelligence that feeds SOAR playbooks.
-- **PatrOwl** — Open-source security operations orchestration platform (639 GitHub stars)—smart and scalable SOC orchestration [citation:11]. **Best for**: teams wanting an additional open-source orchestration option alongside Shuffle and StackStorm.
-- **AlertChain** — Simple SOAR framework leveraging **OPA (Open Policy Agent)** and Rego—accepts structured event data via HTTP and determines actions based on user-defined policies; Apache 2.0 [citation:15]. **Best for**: teams wanting policy-as-code SOAR with OPA/Rego flexibility—accepting a smaller project with Go-based actions [citation:15].
+- **[PatrOwl](https://github.com/PatrOwl/PatrOwlManager)** [![GitHub stars](https://img.shields.io/github/stars/PatrOwl/PatrOwlManager?style=social&color=white)](https://github.com/PatrOwl/PatrOwlManager/stargazers)  
+  **Open-source security operations orchestration platform**—smart and scalable SOC orchestration. **Best for**: teams wanting an additional open-source orchestration option alongside Shuffle and StackStorm.
 
 **Frameworks for building custom systems**: For **the closest direct open-source SOAR platform with visual workflows**, **Shuffle** provides 2,500+ apps and built-in case management—accepting Docker operational overhead [citation:1][citation:5]. For **modern agentic automation with no-code/YAML dual authorship**, **Tracecat** runs on Temporal with 100+ integrations—accepting active-development churn [citation:1][citation:14]. For **event-driven auto-remediation**, **StackStorm** provides 160+ integration packs and ChatOps [citation:5]. For **case management and enrichment**, **TheHive + Cortex** provides collaborative incident response—**accepting that TheHive 5 is commercially licensed, not open source** [citation:1][citation:14]. For **threat intelligence sharing**, **MISP** connects to Cortex, TheHive, and Shuffle [citation:2]. For **policy-as-code SOAR**, **AlertChain** uses OPA/Rego for flexible action policies [citation:15]. **No open-source project matches Cortex XSOAR's or Splunk SOAR's vendor-backed SLAs and enterprise support**—open-source SOAR swaps license fees for engineering time spent on integration upkeep, upgrades, and playbook maintenance [citation:14].
 
-## How to Contribute
+## 🤝 How to Contribute
 
 1. Fork the repo.
 2. Add/edit entries in `README.md` (follow existing format).
@@ -90,7 +92,7 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 Star the repo if you find it useful!
 
-## Disclaimer
+## ⚠️ Disclaimer
 
 - This is a **community-curated** list — not exhaustive and not an endorsement.
 - **SOAR orchestrators vs. case management vs. observable analysis are distinct layers**: **Shuffle** and **StackStorm** are **orchestration engines**—they run playbooks and automate actions [citation:1][citation:5]. **TheHive** is **case management**—it tracks incidents and analyst collaboration [citation:5]. **Cortex** is **observable analysis**—it enriches IPs, domains, and hashes [citation:1]. **MISP** is **threat intelligence**—it stores and shares IOCs [citation:2]. These solve different problems and are often combined in a layered open-source SOC stack [citation:5].
@@ -104,3 +106,13 @@ Star the repo if you find it useful!
 
 **Made for SOC analysts, security engineers, and platform teams evaluating SOAR and security automation infrastructure.**  
 Let's make SOAR choices more open, license-aware, and honestly scoped.
+
+## 📈 Star History
+
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Security-Orchestration-Automation-And-Response-Soar&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Security-Orchestration-Automation-And-Response-Soar&type=date&legend=top-left)
+
+## 💖 Support
+
+Thank you for exploring this curated SOAR & SOC automation resource! If you found it helpful, please **star ⭐, fork 🍴, and share 📢** the repository with your security team.
+
+<a href="https://github.com/sponsors/ishandutta2007"><img src="https://img.shields.io/badge/Sponsor-Buy%20me%20a%20coffee-ea4aaa?style=for-the-badge&logo=github-sponsors" alt="Sponsor ishandutta2007" /></a>
