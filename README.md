@@ -1,6 +1,6 @@
 # Awesome-Security-Orchestration-Automation-And-Response-Soar
 
-# Top Security Orchestration, Automation & Response (SOAR) Ecosystem
+## Top Security Orchestration, Automation & Response (SOAR) Ecosystem
 
 **Curated List of SaaS Products & Open-Source GitHub Projects**  
 *Focused on Playbook Automation, Case Management & Self-Hosted SOC Orchestration*  
